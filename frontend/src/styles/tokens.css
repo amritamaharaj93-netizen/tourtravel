@@ -1,0 +1,16 @@
+:root {
+  --w-primary: #102A43;
+  --w-secondary: #0E8A83;
+  --w-accent: #F28C6B;
+  --w-bg: #F5F7F8;
+  --w-sand: #F2E8D5;
+  --w-white: #FFFFFF;
+  --w-text: #243B53;
+  --w-muted: #627D98;
+  --w-border: rgba(16, 42, 67, 0.1);
+  --w-radius-lg: 1.125rem;
+  --w-radius-md: 0.75rem;
+  --w-shadow-card: 0 12px 32px -12px rgba(16, 42, 67, 0.12);
+  --w-shadow-hover: 0 22px 45px -15px rgba(16, 42, 67, 0.18);
+  --w-transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}

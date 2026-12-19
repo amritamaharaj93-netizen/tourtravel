@@ -19,7 +19,7 @@ export default function HeroSection() {
 
   return (
     <section
-      className="position-relative d-flex align-items-center"
+      className="position-relative d-flex align-items-center section-padding"
       style={{
         minHeight: '88vh',
         backgroundImage:

@@ -75,34 +75,48 @@ export default function TourCard({ tour }) {
           )}
         </div>
 
-        <div className="d-flex align-items-end justify-content-between gap-2 pt-2 border-top">
-          <div>
-            <span className="d-block small text-muted" style={{ fontSize: '0.72rem' }}>
+        <div className="d-flex align-items-end justify-content-between gap-2 pt-3 border-top flex-wrap">
+          <div className="flex-shrink-0">
+            <span className="d-block text-muted" style={{ fontSize: '0.7rem', lineHeight: 1.2 }}>
               Starting from
             </span>
-            <div className="d-flex align-items-baseline gap-2">
-              <span className="fs-5 fw-bold" style={{ color: '#102A43' }}>
+            <div className="d-flex align-items-baseline gap-1 mt-1">
+              <span className="fw-bold" style={{ color: '#102A43', fontSize: '1.12rem', lineHeight: 1 }}>
                 ₹{effectivePrice.toLocaleString('en-IN')}
               </span>
               {tour.discount_price && (
-                <span className="small text-muted text-decoration-line-through">
+                <span
+                  className="text-muted text-decoration-line-through"
+                  style={{ fontSize: '0.75rem', lineHeight: 1 }}
+                >
                   ₹{originalPrice.toLocaleString('en-IN')}
                 </span>
               )}
             </div>
           </div>
 
-          <div className="d-flex gap-2">
+          <div className="d-flex align-items-center gap-2 flex-nowrap">
             <Link
               to={`/tours/${tour.slug}`}
-              className="btn btn-sm rounded-pill px-3 py-2 fw-semibold border"
-              style={{ color: '#102A43', borderColor: 'rgba(16,42,67,0.2)' }}
+              className="btn btn-sm rounded-pill fw-semibold border text-nowrap d-inline-flex align-items-center justify-content-center"
+              style={{
+                color: '#102A43',
+                borderColor: 'rgba(16,42,67,0.2)',
+                fontSize: '0.78rem',
+                padding: '0.46rem 0.78rem',
+                lineHeight: 1.2,
+              }}
             >
               View Details
             </Link>
             <Link
               to={`/book/${tour.slug}`}
-              className="btn btn-wanderly-accent btn-sm px-3 py-2"
+              className="btn btn-wanderly-accent btn-sm text-nowrap d-inline-flex align-items-center justify-content-center"
+              style={{
+                fontSize: '0.78rem',
+                padding: '0.46rem 0.82rem',
+                lineHeight: 1.2,
+              }}
             >
               Book Now
             </Link>

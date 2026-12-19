@@ -39,7 +39,7 @@ export default function AboutPage() {
   return (
     <>
       <section
-        className="py-5 text-white position-relative"
+        className="section-padding text-white position-relative"
         style={{
           background:
             'linear-gradient(135deg, rgba(16,42,67,0.92), rgba(14,138,131,0.85)), url("https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80") center/cover',

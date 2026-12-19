@@ -144,8 +144,8 @@ export function NewsletterSection() {
   };
 
   return (
-    <section className="py-5 bg-white">
-      <div className="container py-3">
+    <section className="section-padding bg-white">
+      <div className="container">
         <div
           className="rounded-4 p-4 p-md-5 text-white position-relative overflow-hidden"
           style={{ background: 'linear-gradient(135deg, #102A43 0%, #0E8A83 100%)' }}

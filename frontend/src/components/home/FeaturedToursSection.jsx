@@ -53,7 +53,7 @@ export default function FeaturedToursSection({
       : tours.filter((t) => t.category === selectedCategory);
 
   return (
-    <section className="section-padding bg-white">
+    <section className="section-padding" style={{ backgroundColor: '#EFF6F6' }}>
       <div className="container">
         <SectionHeader
           eyebrow="Signature Itineraries"
@@ -73,7 +73,7 @@ export default function FeaturedToursSection({
                   onClick={() => setSelectedCategory(cat)}
                   className="btn btn-sm rounded-pill px-3 py-2 fw-medium"
                   style={{
-                    backgroundColor: isActive ? '#102A43' : '#F5F7F8',
+                    backgroundColor: isActive ? '#102A43' : '#FFFFFF',
                     color: isActive ? '#FFFFFF' : '#243B53',
                     border: isActive ? '1px solid #102A43' : '1px solid rgba(16,42,67,0.1)',
                     transition: 'all 0.2s ease',
@@ -96,8 +96,8 @@ export default function FeaturedToursSection({
         ) : error ? (
           /* Error State */
           <div
-            className="rounded-4 p-4 p-md-5 text-center mx-auto border"
-            style={{ maxWidth: 640, backgroundColor: '#F5F7F8' }}
+            className="rounded-4 p-4 p-md-5 text-center mx-auto border bg-white shadow-sm"
+            style={{ maxWidth: 640 }}
           >
             <div
               className="d-inline-flex align-items-center justify-content-center rounded-circle mb-3 text-white"
@@ -129,8 +129,8 @@ export default function FeaturedToursSection({
         ) : visibleTours.length === 0 ? (
           /* Empty State */
           <div
-            className="rounded-4 p-4 p-md-5 text-center mx-auto border"
-            style={{ maxWidth: 600, backgroundColor: '#F5F7F8' }}
+            className="rounded-4 p-4 p-md-5 text-center mx-auto border bg-white shadow-sm"
+            style={{ maxWidth: 600 }}
           >
             <h5 className="fw-bold mb-2">
               {selectedCategory === 'All'

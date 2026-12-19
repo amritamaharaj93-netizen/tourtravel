@@ -143,7 +143,7 @@ export default function TourDetailsPage() {
         </div>
       </section>
 
-      <section className="py-5">
+      <section className="section-padding">
         <div className="container">
           <div className="row g-5">
             {/* Main Details */}

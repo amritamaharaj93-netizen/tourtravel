@@ -35,8 +35,8 @@ export default function ContactPage() {
 
   return (
     <>
-      <section className="py-5 text-white" style={{ backgroundColor: '#102A43' }}>
-        <div className="container py-4 text-center">
+      <section className="section-padding text-white" style={{ backgroundColor: '#102A43' }}>
+        <div className="container py-3 text-center">
           <span
             className="eyebrow-badge mb-3"
             style={{ backgroundColor: 'rgba(242,232,213,0.2)', color: '#F2E8D5' }}
@@ -51,7 +51,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <section className="py-5" style={{ backgroundColor: '#F5F7F8' }}>
+      <section className="section-padding" style={{ backgroundColor: '#F5F7F8' }}>
         <div className="container py-3">
           <div className="row g-5">
             <div className="col-lg-5">

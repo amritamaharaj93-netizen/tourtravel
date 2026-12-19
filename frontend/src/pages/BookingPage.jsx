@@ -121,7 +121,7 @@ export default function BookingPage() {
 
   if (confirmedBooking) {
     return (
-      <section className="py-5" style={{ backgroundColor: '#F5F7F8', minHeight: '80vh' }}>
+      <section className="section-padding" style={{ backgroundColor: '#F5F7F8', minHeight: '80vh' }}>
         <div className="container py-4" style={{ maxWidth: 720 }}>
           <div className="bg-white rounded-4 shadow-lg border p-4 p-md-5 text-center">
             <div
@@ -183,7 +183,7 @@ export default function BookingPage() {
   const totalAmount = unitPrice * numTravelers;
 
   return (
-    <section className="py-5" style={{ backgroundColor: '#F5F7F8' }}>
+    <section className="section-padding" style={{ backgroundColor: '#F5F7F8' }}>
       <div className="container">
         <div className="mb-4">
           <span className="eyebrow-badge mb-2">Secure Checkout</span>

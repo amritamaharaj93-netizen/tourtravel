@@ -47,7 +47,7 @@ export default function RegisterPage() {
   };
 
   return (
-    <section className="py-5" style={{ backgroundColor: '#F5F7F8', minHeight: '82vh' }}>
+    <section className="section-padding" style={{ backgroundColor: '#F5F7F8', minHeight: '82vh' }}>
       <div className="container py-3">
         <div className="row justify-content-center">
           <div className="col-md-8 col-lg-6">

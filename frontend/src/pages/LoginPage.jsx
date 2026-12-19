@@ -38,7 +38,7 @@ export default function LoginPage() {
   };
 
   return (
-    <section className="py-5" style={{ backgroundColor: '#F5F7F8', minHeight: '80vh' }}>
+    <section className="section-padding" style={{ backgroundColor: '#F5F7F8', minHeight: '80vh' }}>
       <div className="container py-4">
         <div className="row justify-content-center">
           <div className="col-md-7 col-lg-5">

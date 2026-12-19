@@ -2,11 +2,11 @@
 node_modules/
 */node_modules/
 
-# Environment variables (never commit secrets)
+# Environment variables (never commit env files)
 .env
+.env.*
 **/.env
-!.env.example
-!**/.env.example
+**/.env.*
 
 # Build outputs
 dist/
